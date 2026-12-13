@@ -1,0 +1,236 @@
+{
+  "skills": {
+    "ai-behavior-trees-utility-ai": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "cf907aa8e339ca034ebd30a868148f7fa678dd3058f17636002772835612724a",
+      "skillPath": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "bevy": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "37c313c073c4e7cfeca4ff576c01d6aec7c8638d06c6eab55aadd604e5cce871",
+      "skillPath": "skills/bevy/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-cameras": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "33fa1b4c47710ed3d0eb57893d195a9e45723a439a03ebe9ed9e3fe2b616cdb0",
+      "skillPath": "skills/bevy-cameras/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-cargo-features": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "ef7caeca144bce45d5ef74f7b6c184925cb7d2837689bafc47b83c5a81475305",
+      "skillPath": "skills/bevy-cargo-features/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-core-concepts": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "bae296795f101626b13bb7cae9297d8db723b78bc97d5d3329cfa7b8fc48bb4e",
+      "skillPath": "skills/bevy-core-concepts/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-diagnostics-profiling": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "a197dcbaa760fef4640eb091ef21fe203bf365013468a1fb16a7615d2b12b3e6",
+      "skillPath": "skills/bevy-diagnostics-profiling/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-ecs": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "c5861f1fb451691cad61d25a1230b8b44d458cc3dc8d7aab52be45f5d837b174",
+      "skillPath": "skills/other-engines/bevy-ecs/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "bevy-ecs-components": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "5bb563d4b0a9e9110d55c767f6b9fe63d4a9393352b4653a79ca72fc4ea0ad76",
+      "skillPath": "skills/bevy-ecs-components/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-ecs-queries": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "1167dca52ee2cdbb676fb165f8340991f59354602940ba8bfed18caa71c2e4c0",
+      "skillPath": "skills/bevy-ecs-queries/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-ecs-systems": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "a644c2641d866a4c913d0727233eb8c789379d23b30727470501b84eb5e63333",
+      "skillPath": "skills/bevy-ecs-systems/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-input-actions": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "c95117b1c7252777dece1119c0901f57bdb0487eb78397ffebb16a04925a96d8",
+      "skillPath": "skills/bevy-input-actions/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-pbr-materials": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "2bf205e6befc45c665217baccfcd1c346879e5b607a1e29b9453668bf8baa63d",
+      "skillPath": "skills/bevy-pbr-materials/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-physics": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "cf56c4515f33bd95c5eab18d799dd3b3addb559aca504ebe2b17a5311f8bb107",
+      "skillPath": "skills/bevy-physics/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-rendering": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "c960024a84159ec7949e9e728c860e537e3a19fc275d4b90798215fbf4dd8e34",
+      "skillPath": "skills/bevy-rendering/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-save-load": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "9285899ab6016cfda1fa5d0cca3e6d4e4d4f4a63e3d5b253b098ed776e4b9be3",
+      "skillPath": "skills/bevy-save-load/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-testing": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "632fc34d8c49d3ac2fcbb78862a172e48bf8f44faccb0fb590aa996a59daf397",
+      "skillPath": "skills/bevy-testing/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-ui": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "a1201f01f8e6367f9643a9789c9228e8b85a3dd752120d3f5935a9bc4bc774a9",
+      "skillPath": "skills/bevy-ui/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-vfx": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "4a0070e1b278f118f91bdbcb493cf87d3bee95aba05d454a78d2a0acc3ddd9bb",
+      "skillPath": "skills/bevy-vfx/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-voxel-data": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "4efe2c21e2e5b1103a06b357821fa128d605dc7c8a96be9dc4a656fc77f08a4f",
+      "skillPath": "skills/bevy-voxel-data/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-voxel-pipeline": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "1dbd23c896be665afae4135aeb21e62f827b78c83a73d673a6f08e7af845a23a",
+      "skillPath": "skills/bevy-voxel-pipeline/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-voxel-runtime": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "78c9bf2341920c11c0a35a249287a6451f5d540323c4f5a23e88fde048844701",
+      "skillPath": "skills/bevy-voxel-runtime/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "bevy-wasm-webgpu": {
+      "commit": "475ed421de043b0a8c1d248243f1e937962dfd02",
+      "computedHash": "dc7516a7062ca40e4e0cf1fe35f0b062c2e170a57c6ad37767f20e460fd05cb5",
+      "skillPath": "skills/bevy-wasm-webgpu/SKILL.md",
+      "source": "chrisgliddon/bevy-skills",
+      "sourceType": "github"
+    },
+    "create-game-assets": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "7695d01f84a543fea3b8806e115ad9da32744a79df271aa377427f6a28a40931",
+      "skillPath": "skills/disciplines/create-game-assets/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-ai": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "f8e19076e9f79447fc94b553c656d15e8461e21d896e7d22b53c45a18c6e6bc6",
+      "skillPath": "skills/disciplines/game-ai/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-feel": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "7b028b48ac7ed34951296f0d0265283f097dff0a6165441caae6135c9b9d7a2d",
+      "skillPath": "skills/disciplines/game-feel/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-ui-ux": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "8c45b9607f5ce39f72171bee18b8ce6de73849e6e69dd96e6e4aa4975aded93f",
+      "skillPath": "skills/disciplines/game-ui-ux/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "performance-optimization": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "69735198fb3e40890fd3a23ba558bff42fb8d69187579048abc39f4a3f0e55de",
+      "skillPath": "skills/disciplines/performance-optimization/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "physics-tuning": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "f77d7a97e3d2acad3310ac23ad7cf1cbe1e6e189f41a8c2cfe88bce07dd0bd93",
+      "skillPath": "skills/disciplines/physics-tuning/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "procedural-gen": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "2ab4165760f5a5e7aec89db110807309ce0e14bce211d3c950808efdd1d143d2",
+      "skillPath": "skills/disciplines/procedural-gen/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "rpg": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "7ae3719463b4854c81bafd55e1f981ce5af87937849786e92b20ba90664c9399",
+      "skillPath": "skills/genres/rpg/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "save-systems": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "5248469a72bb24bc02e137d59b92ae1286be94ccc76a0ef5560140545517f875",
+      "skillPath": "skills/disciplines/save-systems/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "shader-programming": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "052d82db382b9389300f481665101b1b780ebc8142bc0eac5ceaa1c44b1ad474",
+      "skillPath": "skills/disciplines/shader-programming/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "survival-crafting": {
+      "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8",
+      "computedHash": "92be358e06dd4cf07b26394147a5a84b391ab18a9011da5c2f2af90bd6915588",
+      "skillPath": "skills/genres/survival-crafting/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
