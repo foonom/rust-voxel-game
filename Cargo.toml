@@ -1,0 +1,33 @@
+[package]
+name = "voxelcraft"
+version = "0.1.0"
+edition = "2024"
+description = "A Minecraft-like voxel sandbox built with Rust and Bevy"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+# Default features pull in audio (ALSA) and Wayland, neither of which is
+# available in every build environment. X11 + the 3D/UI feature sets are all
+# this game needs.
+bevy = { version = "0.20", default-features = false, features = [
+    "std",
+    "async_executor",
+    "bevy_asset",
+    "bevy_log",
+    "bevy_state",
+    "bevy_winit",
+    "default_font",
+    "multi_threaded",
+    "reflect_auto_register",
+    "ui_bevy_render",
+    "bevy_ui_widgets",
+    "3d_bevy_render",
+    "ui_picking",
+    "x11",
+] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
